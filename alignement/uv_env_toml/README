@@ -1,0 +1,5 @@
+run uv sync
+to activate the environment, launch the following command
+```bash
+source <alignment_folder_path>/uv_env_toml/.venv/bin/activate
+```

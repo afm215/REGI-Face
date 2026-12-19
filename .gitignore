@@ -1,0 +1,16 @@
+*.tar
+**__pycache__**
+**uv.lock**
+models/**/*.ckpt
+datasets/RFW/*
+datasets/BFW/*
+datasets/BUPT/*
+datasets/BUPT_val/*
+datasets/BUPT_test/*
+datasets/BUPT_train/*
+!datasets/RFW/README
+!datasets/BUPT_val/README
+!datasets/BUPT_test/README
+!datasets/BUPT_train/README
+!datasets/BUPT/README
+!datasets/BFW/README
