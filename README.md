@@ -1,6 +1,8 @@
 # Supplementary Material for "Reliable Face Ethnicity and Gender Inference"
 
-This repository contains the source code for the experiments presented in our paper **Reliable Face Ethnicity and Gender Inference**.
+[![arXiv](https://img.shields.io/badge/arXiv-2612.32401-b31b1b.svg)](https://arxiv.org/pdf/2612.32401)
+
+This repository contains the source code for the experiments presented in our paper [**Reliable Face Ethnicity and Gender Inference**](https://arxiv.org/pdf/2612.32401).
 
 Our work proposes a modular, reproducible, and reliable pipeline and dataset for Demographic Attribute Inference (DAI) by leveraging pretrained face recognition (FR) models combined with non-linear SVM classifiers. This approach is evaluated across three key dimensions: **accuracy**, **fairness**, and a novel **robustness** metric we introduce called Homogeneity Entropy (HomE), which measures intra-identity prediction consistency.
 
@@ -30,7 +32,7 @@ The code is written in Python and relies on several common scientific computing 
 Install uv and run the following command 
 ```bash
 uv sync
-````
+```
 This will create a .venv folder (virtual environment) at the root of the project. Activate it with the command :
 ```bash
 source .venv/bin/activate
@@ -73,7 +75,7 @@ The script accepts several arguments to configure the evaluation run:
 
 To replicate a run from our paper for ethnicity prediction and robustness using a pretrained `adaface_ir_50` model:
 
-1. Download the weight at https://github.com/mk-minchul/AdaFace, (e.g the R50 Webface4M) and name it `models/ir_50/adaface_ir_50.ckpt` :
+1. Download the weight at [https://github.com/mk-minchul/AdaFace](https://github.com/mk-minchul/AdaFace), (e.g the R50 Webface4M) and name it `models/ir_50/adaface_ir_50.ckpt` :
 
 2. **Experiments Reproducibility**: Run the evaluation main script on BFW:
 
@@ -155,4 +157,3 @@ python inference.py --mode gender \
 
 ## 🛢 Datasets and Weights
 Dataset metadata (annotations) and pre-trained models/backbones are available on [this drive](https://1drv.ms/f/c/c452783a8b2f31f6/IgA2na5UI26BSZk7DbPVI5InAVrkWm69QSwGK5vU1jkU1Rk?e=kYr2Pm).
-
